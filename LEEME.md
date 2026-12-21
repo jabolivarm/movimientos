@@ -53,3 +53,5 @@ Crea un atajo con estas acciones, en este orden:
 4. **Abrir URL**.
 
 La página prepara el movimiento y tú lo revisas y guardas. Nunca se guarda solo.
+
+Empieza la frase con el negocio: "Boltro, compré 200 de Zelle a 1020 por pago móvil", "Only Monaco, gasté 20 dólares en publicidad", "Hertz, compré exhibidores por 200 dólares", "Personal, gasté 15 dólares en comida". Si dictas varios movimientos seguidos, el negocio vale para los siguientes hasta que nombres otro.

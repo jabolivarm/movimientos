@@ -42,3 +42,14 @@ Abre esa dirección, entra con tu correo y contraseña y elige **Agregar a panta
 - No subas a GitHub tus respaldos ni `Saldos iniciales.json`: el repositorio es público.
 - **Sin configurar:** si `config.js` está vacío, los datos quedan solo en ese navegador. Sirve para probar. Para pasarlos a Firebase, descarga el respaldo y restáuralo después de entrar.
 - **Sin internet:** puedes abrirla y anotar. Se envía al volver la conexión.
+
+## Dictar desde el iPhone
+
+Crea un atajo con estas acciones, en este orden:
+
+1. **Dictar texto**, en español.
+2. **Codificar URL**, aplicada al texto dictado.
+3. **URL**: `https://TU-USUARIO.github.io/movimientos/#decir=` y, pegado al final, el texto codificado.
+4. **Abrir URL**.
+
+La página prepara el movimiento y tú lo revisas y guardas. Nunca se guarda solo.

@@ -38,5 +38,7 @@ Abre esa dirección, entra con tu correo y contraseña y elige **Agregar a panta
 
 - **Tasas:** al abrir, y cada 3 horas, la app anota el BCV (DolarApi) y el USDT de Binance P2P (CriptoYa, promedio entre compra y venta). Si un servicio falla, escríbelas en **Tasas**. Lo que anotas a mano no se cambia solo ese día.
 - **Respaldo:** pulsa **Descargar respaldo** una vez por semana, al pie de la página, y guárdalo en un lugar privado.
+- **Restaurar respaldo** reemplaza TODO lo que hay en la app por el contenido del archivo. Antes descarga una copia de lo actual.
+- No subas a GitHub tus respaldos ni `Saldos iniciales.json`: el repositorio es público.
 - **Sin configurar:** si `config.js` está vacío, los datos quedan solo en ese navegador. Sirve para probar. Para pasarlos a Firebase, descarga el respaldo y restáuralo después de entrar.
 - **Sin internet:** puedes abrirla y anotar. Se envía al volver la conexión.
